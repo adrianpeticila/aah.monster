@@ -4,3 +4,7 @@
 .codex/
 .cursor/
 server/agent_ledger.json
+
+.env
+.env.*
+!.env.example
