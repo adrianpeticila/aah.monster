@@ -1,0 +1,12 @@
+name = "aah-monster-agent-buy"
+main = "worker.js"
+compatibility_date = "2024-03-20"
+
+[[routes]]
+pattern = "*aah.monster/api/agent/buy*"
+zone_name = "aah.monster"
+
+[[kv_namespaces]]
+binding = "AGENT_STORE"
+id = "af8cca5022d94ae2b88fa95e3088638a"
+preview_id = "mock-preview-id"
