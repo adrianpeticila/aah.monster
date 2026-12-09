@@ -2,7 +2,7 @@
 
 ## Services
 
-Aah, Monster! is Adrian M. Peticila's public consultancy site. It offers written personal branding services and a Vibe-Coded SaaS Security and AEO Audit for AI-built applications.
+Aah, Monster! is Adrian M. Peticila's public consultancy site. It offers written personal branding services, a Vibe-Coded SaaS Security and AEO Audit for AI-built applications, and links the nine B2B diagnostic tools on `*.aah.monster` subdomains (see the "B2B Diagnostic Suite" section in `llms.txt` and on the homepage).
 
 Read these files for service context:
 

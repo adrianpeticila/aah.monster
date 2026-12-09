@@ -112,6 +112,22 @@ Deliverables:
 
 ---
 
+## The B2B diagnostic suite (*.aah.monster)
+
+Nine small tools that find what dashboards miss. Free pre-checks run in your browser; audits and subscriptions get the fix applied. All async, all written, no calls.
+
+- **Funnel by aah** · [funnel.aah.monster](https://funnel.aah.monster/) · Free check, Audit EUR 149, Solo EUR 49/mo: checks paid landing pages on iPhone and desktop for broken forms, consent banner overlap and dropped GA4/CRM leads.
+- **Answer by aah** · [answer.aah.monster](https://answer.aah.monster/) · Free check, Audit EUR 149: diagnoses why AI engines cite your competitors instead of you, with evidence and page briefs.
+- **Facts by aah** · [facts.aah.monster](https://facts.aah.monster/) · Free scan, Core EUR 39/mo: finds where your public pages contradict each other on prices, plan limits and company numbers, in English and German.
+- **NDA by aah** · [nda.aah.monster](https://nda.aah.monster/) · Free scan, Audit EUR 149, Pro EUR 49/mo: scans agency sites for confidential client-name leaks in alt text, file names and metadata. Client names never leave your browser.
+- **UTM by aah** · [utm.aah.monster](https://utm.aah.monster/) · Free check, Fix Pass EUR 19: reads your GA4 source export, finds every attribution leak and returns the tested regex fix. No Google connection.
+- **Calls by aah** · [calls.aah.monster](https://calls.aah.monster/) · Free (5 calls), Solo EUR 39/mo: turns sales call transcripts into ranked buyer questions and page briefs, names redacted locally.
+- **Patch by aah** · [patch.aah.monster](https://patch.aah.monster/) · Free (3 diffs/mo), Solo EUR 29/mo: SEO fixes as diffs you approve once, applied and proven in the raw HTML, with rollback.
+- **MiCA by aah** · [mica.aah.monster](https://mica.aah.monster/) · Free pre-check, waitlist: pre-checks crypto marketing drafts against 8 MiCA rules in your browser. A pre-check, not legal advice.
+- **Claims by aah** · [claims.aah.monster](https://claims.aah.monster/) · Free scan, Audit EUR 149: scans EU compliance pages for stale or unclear claims against a sourced regulatory timeline. A pre-check, not legal advice.
+
+---
+
 ## Process
 
 1. **You pay & submit**: short intake form, 10 minutes. No discovery calls. Not now, not ever.

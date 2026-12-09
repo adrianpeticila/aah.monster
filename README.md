@@ -21,6 +21,22 @@ Live: [aah.monster](https://aah.monster)
 - [Gaia Code](https://aah.monster/gaia-code/): deterministic code grading for pasted snippets or entire GitHub repos. Score, grade, findings, optional security pass. Runs in your browser: no AI opinion, no upload.
 - [Eos MCP](https://aah.monster/eos-mcp/): drop-in MCP servers for AI agents. Hosted, scaled, MIT-licensed. Free tier, hosted Pro, Enterprise.
 
+## B2B Diagnostic Suite
+
+Nine small diagnostic tools on `*.aah.monster` subdomains. Free pre-checks run in the browser, paid audits and subscriptions get the fix applied. Same async, written-delivery ethos as the consultancy.
+
+- [Funnel by aah](https://funnel.aah.monster/): lead-path checks for paid landing pages (broken forms, consent banner overlap, dropped GA4/CRM leads). Free check, Audit EUR 149, Solo EUR 49/mo.
+- [Answer by aah](https://answer.aah.monster/): diagnoses why AI engines cite your competitors, with evidence and page briefs. Free check, Audit EUR 149.
+- [Facts by aah](https://facts.aah.monster/): finds contradictions between public pages on prices and plan limits, in English and German. Free scan, Core EUR 39/mo.
+- [NDA by aah](https://nda.aah.monster/): scans agency sites for confidential client-name leaks in metadata and assets, browser-only. Free scan, Audit EUR 149, Pro EUR 49/mo.
+- [UTM by aah](https://utm.aah.monster/): GA4 source attribution leaks found and fixed from the export, no Google connection. Free check, Fix Pass EUR 19.
+- [Calls by aah](https://calls.aah.monster/): sales call transcripts turned into ranked buyer questions and page briefs, redacted locally. Free 5 calls, Solo EUR 39/mo.
+- [Patch by aah](https://patch.aah.monster/): approval-gated SEO diffs, applied and proven in raw HTML, with rollback. Free 3 diffs/mo, Solo EUR 29/mo.
+- [MiCA by aah](https://mica.aah.monster/): free browser pre-check for crypto marketing drafts against 8 MiCA rules. A pre-check, not legal advice. Waitlist only.
+- [Claims by aah](https://claims.aah.monster/): scans EU compliance pages for stale claims against a sourced regulatory timeline. Free scan, Audit EUR 149.
+
+The nine subdomains are separate Cloudflare Pages projects with their own hosts. Per the sitemap protocol (one host per sitemap), they are not listed in this repo's `sitemap.xml`: they are indexed via `llms.txt`, the homepage suite section, and their own `robots.txt`/`sitemap.xml` on each subdomain.
+
 ## Press & Third-Party Proof
 
 - [Authority Magazine](https://medium.com/authority-magazine/adrian-m-peticila-of-aah-monster-on-how-to-build-your-brand-as-an-executive-and-why-it-matters-1f9ebf5c0485): Adrian M Peticila Of Aah! Monster On How to Build Your Brand as an Executive.

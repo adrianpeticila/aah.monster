@@ -102,6 +102,22 @@ No. Every engagement starts with a written brief and ends with a written deliver
 
 ---
 
+## B2B Diagnostic Suite (*.aah.monster)
+
+Nine small diagnostic tools that find what dashboards miss. Each runs a free pre-check in the browser; audits and subscriptions get the fix applied. All async, all written, no calls.
+
+- **Funnel by aah** (free check, Audit EUR 149, Solo EUR 49/mo): https://funnel.aah.monster/. Checks paid landing pages on iPhone and desktop for broken forms, consent banner overlap and dropped GA4/CRM leads.
+- **Answer by aah** (free check, Audit EUR 149): https://answer.aah.monster/. Diagnoses why ChatGPT, Perplexity and Claude cite competitors instead of you, with evidence, confidence ranges and page briefs.
+- **Facts by aah** (free scan, Core EUR 39/mo): https://facts.aah.monster/. Finds contradictions between public pages and the fact sheet on prices, plan limits and company numbers, in English and German.
+- **NDA by aah** (free scan, Audit EUR 149, Pro EUR 49/mo): https://nda.aah.monster/. Scans agency sites for confidential client-name leaks in alt text, file names and document metadata. Client names never leave the browser in the free scan.
+- **UTM by aah** (free check, Fix Pass EUR 19): https://utm.aah.monster/. Reads the GA4 source export, finds every attribution leak and returns the tested regex fix. No Google connection, no login.
+- **Calls by aah** (free 5 calls, Solo EUR 39/mo): https://calls.aah.monster/. Turns sales call transcripts into ranked buyer questions and page briefs, names redacted locally.
+- **Patch by aah** (free 3 diffs/mo, Solo EUR 29/mo): https://patch.aah.monster/. SEO fixes as editable diffs you approve once, applied and proven in the raw HTML, with rollback. Not affiliated with WordPress.
+- **MiCA by aah** (free pre-check, waitlist): https://mica.aah.monster/. Pre-checks crypto marketing drafts against 8 MiCA rules in the browser. A pre-check, not legal advice. Rule pack v0.1 has not been reviewed by a lawyer.
+- **Claims by aah** (free scan, Audit EUR 149): https://claims.aah.monster/. Scans EU compliance pages for stale or unclear claims against a sourced regulatory timeline. A pre-check, not legal advice.
+
+---
+
 ## Free Resources & Tools
 
 - **B2B Positioning Linter**: https://aah.monster/tools/positioning-linter/. Instant deterministic client-side analysis of founder headlines, bios, and landing page hooks. Scores buzzword/slop density, title dumping, and positioning cowardice. Free.

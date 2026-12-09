@@ -1,8 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- The nine B2B diagnostic products (funnel, answer, facts, nda, utm, calls, patch, mica, claims) live on
+     their own *.aah.monster hosts as separate Cloudflare Pages projects. The sitemap protocol allows one
+     host per sitemap, so they are indexed via llms.txt, the homepage suite section and their own per-host
+     robots.txt/sitemap.xml, not here. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://aah.monster/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
