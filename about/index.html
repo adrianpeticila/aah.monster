@@ -623,8 +623,8 @@
       const cs = getComputedStyle(container);
       const maxWidth = container.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) - 6;
       let lo = 10, hi = 800, mid;
-      el.style.display = 'inline-block';
-      el.style.width = 'auto';
+      el.style.alignSelf = 'flex-start';
+      el.style.width = 'max-content';
       el.style.fontSize = hi + 'px';
       while (lo < hi - 1) {
         mid = Math.floor((lo + hi) / 2);
@@ -632,7 +632,7 @@
         el.scrollWidth <= maxWidth ? (lo = mid) : (hi = mid);
       }
       el.style.fontSize = lo + 'px';
-      el.style.display = '';
+      el.style.alignSelf = '';
       el.style.width = '';
     }
     function fitAll() { document.querySelectorAll('.ph-words .fit-line').forEach(fitLine); }
