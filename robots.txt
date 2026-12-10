@@ -49,11 +49,15 @@ Allow: /
 User-agent: 1F916
 Allow: /
 
-Allow: /security-audit/
-
-# FAQ - open explicitly for classic + AI crawlers
+# Search engines: canonical HTML only (.md remains open for AI crawlers above)
 User-agent: Googlebot
 Allow: /faq/
+Disallow: /README.md
+Disallow: /*.md$
+
+User-agent: Bingbot
+Disallow: /README.md
+Disallow: /*.md$
 
 User-agent: GPTBot
 Allow: /faq/
@@ -65,4 +69,3 @@ User-agent: PerplexityBot
 Allow: /faq/
 
 Sitemap: https://aah.monster/sitemap.xml
-Sitemap: https://aah.monster/sitemap-markdown.xml

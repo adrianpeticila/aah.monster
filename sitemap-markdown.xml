@@ -25,4 +25,13 @@
   <url><loc>https://aah.monster/AGENTS.md</loc><changefreq>monthly</changefreq><priority>0.2</priority></url>
   <url><loc>https://aah.monster/services/index.md</loc><priority>0.8</priority></url>
 
+  <url><loc>https://aah.monster/funnel.md</loc><priority>0.7</priority></url>
+  <url><loc>https://aah.monster/answer.md</loc><priority>0.7</priority></url>
+  <url><loc>https://aah.monster/facts.md</loc><priority>0.7</priority></url>
+  <url><loc>https://aah.monster/nda.md</loc><priority>0.7</priority></url>
+  <url><loc>https://aah.monster/utm.md</loc><priority>0.7</priority></url>
+  <url><loc>https://aah.monster/calls.md</loc><priority>0.7</priority></url>
+  <url><loc>https://aah.monster/patch.md</loc><priority>0.7</priority></url>
+  <url><loc>https://aah.monster/mica.md</loc><priority>0.7</priority></url>
+  <url><loc>https://aah.monster/claims.md</loc><priority>0.7</priority></url>
 </urlset>
