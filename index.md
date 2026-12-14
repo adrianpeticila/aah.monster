@@ -157,6 +157,7 @@ Adrian M. Peticila applies brand architecture thinking to individuals, the same 
 - The CMO: [CMO Building An AI-Native Marketing Organization Says Marketing Leaders Are Focused On The Wrong AI Risks](https://thecmo.com/career/adrian-peticila-2/)
 - Authority Magazine: [Guardians of AI: Adrian M. Peticila of Grai and Aah, Monster! on How AI Leaders Are Keeping AI Safe](https://authoritymag.co/articles/adrian-m-peticila-why-deleting-ai-buzzwords-fails-if-you-keep-writing-formulaic) ([Medium](https://medium.com/authority-magazine/guardians-of-ai-adrian-m-peticila-of-grai-and-aah-monster-on-how-ai-leaders-are-keeping-ai-safe-86d46afe2804))
 - Citation Labs: [Adrian Peticila on Why AI Visibility Belongs to Leadership](https://citationlabs.com/adrian-peticila-ai-visibility/)
+- IdeaMensch: [Adrian M. Peticila - Founder of Aah, Monster!](https://ideamensch.com/adrian-peticila/)
 
 ---
 

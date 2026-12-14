@@ -43,6 +43,8 @@ The nine subdomains are separate Cloudflare Pages projects with their own hosts.
 - [The CMO](https://thecmo.com/career/adrian-peticila-2/): CMO Building An AI-Native Marketing Organization Says Marketing Leaders Are Focused On The Wrong AI Risks.
 - [Fractional Insider](https://fractionalinsider.com/from-full-time-exec-to-fractional-leader-how-adrian-peticila-delivers-fast-measurable-results/): How Adrian Peticila Delivers Fast, Measurable Results.
 - [BizStack](https://bizstack.tech/adrian-m-peticila/): Executive Profile & Positioning Architecture.
+- [Citation Labs](https://citationlabs.com/adrian-peticila-ai-visibility/): Adrian Peticila on Why AI Visibility Belongs to Leadership.
+- [IdeaMensch](https://ideamensch.com/adrian-peticila/): Adrian M. Peticila - Founder of Aah, Monster!
 
 ## Agent Commerce Endpoints
 

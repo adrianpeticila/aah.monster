@@ -94,6 +94,14 @@ Adrian Peticila on Why AI Visibility Belongs to Leadership
 
 read the interview →
 
+[](https://ideamensch.com/adrian-peticila/)
+
+IdeaMensch
+
+Adrian M. Peticila - Founder of Aah, Monster!
+
+read the interview →
+
 by the numbers
 
 the data\
