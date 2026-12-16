@@ -314,7 +314,7 @@
       .ph-bottom { flex-direction: column; align-items: flex-start; }
     }
   </style>
-</head>
+<script src="/clarity.js" defer></script></head>
 <body>
 
   <!-- NAVIGATION -->
@@ -364,7 +364,7 @@
         <form id="audit-form" onsubmit="event.preventDefault(); runCanaryAudit();">
           <div class="form-group">
             <label for="app-url">SaaS Live URL or Deployment Domain</label>
-            <input type="url" id="app-url" class="input-text" placeholder="https://your-product.com or https://your-project.lovable.app" required>
+            <input type="url" id="app-url" class="input-text" placeholder="https://your-product.com or https://your-project.lovable.app" required data-clarity-mask="true">
           </div>
 
           <div class="form-group">
@@ -380,7 +380,7 @@
 
           <div class="form-group">
             <label for="founder-notes">Target Data Asset (Optional note)</label>
-            <input type="text" id="founder-notes" class="input-text" placeholder="e.g. OpenAI API calls, customer billing records, user file uploads">
+            <input type="text" id="founder-notes" class="input-text" placeholder="e.g. OpenAI API calls, customer billing records, user file uploads" data-clarity-mask="true">
           </div>
 
           <button type="submit" id="btn-run-sim" class="btn-red">inspect attack surface in 60s →</button>

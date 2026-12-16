@@ -137,7 +137,7 @@
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
 }
   </script>
-</head>
+<script src="/clarity.js" defer></script></head>
 <body>
   <a href="#main" class="skip-link">Skip to main content</a>
 
@@ -160,10 +160,10 @@
       <p class="sec-body">deterministic code grading for pasted snippets or GitHub repos. scores code quality, maintainability, and best practices instantly, with an optional security pass. the more affordable alternative to CodeRabbit. runs in the browser, no signup for the free grade.</p>
       <div style="background:var(--card);border:1px solid var(--card-border);padding:2.5rem;margin:2rem 0 3rem;">
         <label for="code" style="display:block;font-family:var(--body);font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mid);margin-bottom:.5rem;">Paste code (5000 char limit)</label>
-        <textarea id="code" placeholder="Paste your code here..." maxlength="5000" style="width:100%;background:var(--bg);border:1px solid var(--rule);color:var(--fg);font-family:var(--body);font-size:.85rem;line-height:1.6;padding:1rem;resize:vertical;min-height:160px;margin-bottom:1.5rem;"></textarea>
+        <textarea id="code" placeholder="Paste your code here..." maxlength="5000" style="width:100%;background:var(--bg);border:1px solid var(--rule);color:var(--fg);font-family:var(--body);font-size:.85rem;line-height:1.6;padding:1rem;resize:vertical;min-height:160px;margin-bottom:1.5rem;" data-clarity-mask="true"></textarea>
         <label for="lang" style="display:block;font-family:var(--body);font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mid);margin-bottom:.5rem;">Language</label>
-        <select id="lang" style="width:100%;background:var(--bg);border:1px solid var(--rule);color:var(--fg);font-family:var(--body);font-size:.85rem;padding:.7rem 1rem;margin-bottom:1.5rem;"><option>JavaScript</option><option>TypeScript</option><option>Python</option><option>Go</option><option>Rust</option><option>PHP</option><option>Java</option><option>C#</option><option>HTML/CSS</option><option>Other</option></select>
-        <div style="display:flex;align-items:center;gap:.75rem;margin-bottom:1.5rem;"><input type="checkbox" id="sec" style="width:18px;height:18px;"><label for="sec" style="font-size:.8rem;color:var(--mid);">Include security scan (premium)</label></div>
+        <select id="lang" style="width:100%;background:var(--bg);border:1px solid var(--rule);color:var(--fg);font-family:var(--body);font-size:.85rem;padding:.7rem 1rem;margin-bottom:1.5rem;" data-clarity-mask="true"><option>JavaScript</option><option>TypeScript</option><option>Python</option><option>Go</option><option>Rust</option><option>PHP</option><option>Java</option><option>C#</option><option>HTML/CSS</option><option>Other</option></select>
+        <div style="display:flex;align-items:center;gap:.75rem;margin-bottom:1.5rem;"><input type="checkbox" id="sec" style="width:18px;height:18px;" data-clarity-mask="true"><label for="sec" style="font-size:.8rem;color:var(--mid);">Include security scan (premium)</label></div>
         <button id="runBtn" style="font-family:var(--body);font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--red);color:white;border:none;padding:.8rem 1.8rem;cursor:pointer;">Analyze code</button>
       </div>
       <div id="gradeOut" style="display:none;margin-top:2rem;border-top:1px solid var(--rule);padding-top:2rem;">
