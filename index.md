@@ -172,6 +172,7 @@ Adrian M. Peticila applies brand architecture thinking to individuals, the same 
 - LinkedIn: [linkedin.com/in/adrian-peticila](https://www.linkedin.com/in/adrian-peticila/)
 - X/Twitter: [x.com/adrianmpeticila](https://x.com/adrianmpeticila)
 - Crunchbase: [crunchbase.com/person/adrian-peticila](https://www.crunchbase.com/person/adrian-peticila)
+- Hugging Face: [huggingface.co/AdrianMPeticila](https://huggingface.co/AdrianMPeticila)
 - Product Hunt: [producthunt.com/@adrian_m_peticila](https://www.producthunt.com/@adrian_m_peticila)
 
 Contact: hello@aah.monster

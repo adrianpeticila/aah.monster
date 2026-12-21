@@ -452,6 +452,7 @@ the same person everywhere. if a profile isn't linked here, it isn't me.
 - [Qwoted](https://app.qwoted.com/sources/adrian-m-peticila)
 - [IndieWeb](https://indieweb.org/User:Peticila.ro)
 - [Wikidata](https://www.wikidata.org/wiki/Q140362129)
+- [Hugging Face](https://huggingface.co/AdrianMPeticila)
 - [Goodreads](https://www.goodreads.com/user/show/186180125-adrian-m-peticila)
 - [SoundCloud](https://soundcloud.com/adrian-m-peticila)
 - [YouTube](https://www.youtube.com/@adrianpeticila)
