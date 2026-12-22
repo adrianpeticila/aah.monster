@@ -14,6 +14,8 @@ The site is served by GitHub Pages with Cloudflare in front. Both keep standard 
 
 ## analytics
 
+Traffic analytics also runs on Cloudflare Web Analytics in cookieless mode (no cookies, no cross-site tracking, no personal profile).
+
 Behaviour analytics runs on Microsoft Clarity, project zu3s9a1jao, in cookieless mode. No cookie is set and no profile is built across other sites.
 
 Every input, textarea and select field on the site carries data-clarity-mask, so nothing typed is recorded. If your browser sends Do Not Track or Global Privacy Control, the script does not load at all.
@@ -36,4 +38,4 @@ If the answer does not settle it, you can complain to the Romanian supervisory a
 
 ## changes
 
-This page is the whole policy. When the setup changes, the page changes with it. Last updated 2026-12-16.
+This page is the whole policy. When the setup changes, the page changes with it. Last updated 2026-12-22.
