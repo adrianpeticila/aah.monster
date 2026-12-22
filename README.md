@@ -8,7 +8,9 @@ The name is the brief. A brand should make you feel something. Most make you fee
 
 **Stack:** static site, GitHub Pages, custom domain. No CMS. When your site is one opinion long, you don't need a database.
 
-Built and maintained with an AI pair, supervised by [Gorgona](https://github.com/adrianpeticila/gorgona), the operating system that runs all my brands.
+Built and maintained with an AI pair, supervised by [Gorgona v0.2.1](https://github.com/adrianpeticila/gorgona) (Zenodo DOI [`10.5281/zenodo.25505399`](https://doi.org/10.5281/zenodo.25505399)).
+
+Voice DNA & cadence gating engine: [grai.page](https://grai.page) ([OpenAI ChatGPT Plugin](https://grai.page/try)).
 
 Live: [aah.monster](https://aah.monster)
 
@@ -52,3 +54,8 @@ Autonomous agents can query products and initiate programmatic checkout:
 - **Agent Entrypoint**: `https://aah.monster/.well-known/agent.json`
 - **Product Catalog (JSON)**: `https://aah.monster/api/catalog.json`
 - **Purchase Gateway**: `POST https://aah.monster/api/agent/buy`
+
+
+## Copyright
+
+Copyright (c) 2026 Adrian M. Peticila. All rights reserved.
