@@ -52,6 +52,7 @@ Allow: /
 # Search engines: canonical HTML only (.md remains open for AI crawlers above)
 User-agent: Googlebot
 Allow: /faq/
+Allow: /li/
 Disallow: /README.md
 Disallow: /*.md$
 

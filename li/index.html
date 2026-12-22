@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>From LinkedIn · aah, monster!</title>
+  <meta name="description" content="Direct landing page from LinkedIn for Adrian M. Peticila and aah, monster!: written positioning diagnostics, manifesto, and 9 B2B diagnostic tools. No calls, async only.">
+  <link rel="canonical" href="https://aah.monster/li/">
+  <link rel="alternate" type="text/markdown" href="https://aah.monster/li.md">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aah.monster/li/">
+  <meta property="og:title" content="From LinkedIn · aah, monster!">
+  <meta property="og:description" content="One document, no calls. Written positioning diagnostics and 9 B2B diagnostic tools on *.aah.monster.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="aah, monster!">
+  <meta property="og:image" content="https://aah.monster/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@adrianmpeticila">
+  <meta name="twitter:title" content="From LinkedIn · aah, monster!">
+  <meta name="twitter:description" content="One document, no calls. Written positioning diagnostics and 9 B2B diagnostic tools.">
+  <meta name="twitter:image" content="https://aah.monster/og-image.png">
+  <meta name="author" content="Adrian M. Peticila">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F2F1ED">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0F0F0F">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" as="font" href="/fonts/SpriteGraffiti.woff" type="font/woff" crossorigin>
+  <link rel="preload" as="font" href="/fonts/sono-latin.woff2" type="font/woff2" crossorigin>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://aah.monster/li/",
+        "url": "https://aah.monster/li/",
+        "name": "From LinkedIn · aah, monster!",
+        "description": "Direct landing page from LinkedIn for Adrian M. Peticila and aah, monster!: written positioning diagnostics, manifesto, and 9 B2B diagnostic tools.",
+        "inLanguage": "en",
+        "isPartOf": { "@id": "https://aah.monster/#website" },
+        "author": { "@id": "https://peticila.ro/#person" },
+        "dateModified": "2026-12-22"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://aah.monster/" },
+          { "@type": "ListItem", "position": 2, "name": "From LinkedIn", "item": "https://aah.monster/li/" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #F2F1ED;
+      --fg: #111111;
+      --mid: #595959;
+      --mid-soft: #777777;
+      --card: #FFFFFF;
+      --card-border: rgba(17, 17, 17, 0.09);
+      --rule: rgba(17, 17, 17, 0.1);
+      --red: #D42020;
+      --red-deep: #A80E0E;
+      --display: 'Sprite Graffiti', sans-serif;
+      --body: 'Sono', monospace;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0F0F0F;
+      --fg: #F0EFEB;
+      --mid: #999999;
+      --mid-soft: #999999;
+      --card: #1A1A1A;
+      --card-border: rgba(255, 255, 255, 0.08);
+      --rule: rgba(255, 255, 255, 0.09);
+    }
+
+    @supports (color: color(display-p3 0.85 0.12 0.12)) {
+      @media (color-gamut: p3) {
+        :root {
+          --red-p3: color(display-p3 0.85 0.12 0.12);
+          --red-p3-glow: color(display-p3 0.98 0.10 0.10 / 0.35);
+          --btn-hdr-glow: 0 0 24px var(--red-p3-glow);
+        }
+        .cta-primary {
+          box-shadow: var(--btn-hdr-glow);
+        }
+      }
+    }
+
+    @font-face {
+      font-family: 'Sprite Graffiti';
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: local('Sprite Graffiti'), url('/fonts/SpriteGraffiti.woff') format('woff');
+    }
+
+    @font-face {
+      font-family: 'Sono';
+      font-style: normal;
+      font-weight: 400 800;
+      font-display: swap;
+      src: url('/fonts/sono-latin.woff2') format('woff2');
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: var(--body);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      transition: background 140ms ease, color 140ms ease;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -100%;
+      left: 16px;
+      background: var(--red);
+      color: #F0EFEB;
+      padding: 8px 16px;
+      font-size: 14px;
+      border-radius: 2px;
+      z-index: 100;
+      text-decoration: none;
+    }
+    .skip-link:focus { top: 8px; }
+
+    header {
+      border-bottom: 1px solid var(--rule);
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .wordmark {
+      font-family: var(--display);
+      font-size: 24px;
+      line-height: 1.05;
+      letter-spacing: -0.01em;
+      color: var(--fg);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .wordmark span { color: var(--red); }
+
+    .theme-btn {
+      font-family: var(--body);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      background: transparent;
+      color: var(--fg);
+      border: 1px solid var(--rule);
+      border-radius: 2px;
+      padding: 6px 12px;
+      cursor: pointer;
+    }
+    .theme-btn:hover { border-color: var(--fg); }
+    .theme-btn:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+
+    main {
+      flex: 1;
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 48px 24px 64px;
+      display: flex;
+      flex-direction: column;
+      gap: 48px;
+    }
+
+    .hero {
+      max-width: 760px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .tag-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .tag-hot {
+      display: inline-block;
+      background: var(--red);
+      color: #F0EFEB;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      line-height: 1.3;
+      text-transform: uppercase;
+      padding: 4px 8px;
+      border-radius: 2px;
+    }
+
+    .meta-note {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: var(--mid);
+    }
+
+    h1 {
+      font-family: var(--display);
+      font-weight: 400;
+      font-size: clamp(40px, 7vw, 60px);
+      line-height: 1.05;
+      letter-spacing: -0.01em;
+      color: var(--fg);
+    }
+
+    h2 {
+      font-family: var(--display);
+      font-weight: 400;
+      font-size: clamp(28px, 4vw, 36px);
+      line-height: 1.15;
+      color: var(--fg);
+    }
+
+    .lead {
+      font-size: 17px;
+      line-height: 1.6;
+      color: var(--fg);
+      max-width: 62ch;
+    }
+
+    .lead-muted {
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--mid);
+      max-width: 62ch;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-top: 4px;
+    }
+
+    .cta-primary,
+    .cta-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--body);
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.2;
+      text-decoration: none;
+      padding: 14px 22px;
+      border-radius: 2px;
+      transition: background 120ms ease, border-color 120ms ease, color 120ms ease;
+    }
+
+    .cta-primary {
+      background: var(--red);
+      color: #F0EFEB;
+      border: 1px solid var(--red);
+    }
+    .cta-primary:hover {
+      background: var(--red-deep);
+      border-color: var(--red-deep);
+    }
+    .cta-primary:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+
+    .cta-secondary {
+      background: var(--card);
+      color: var(--fg);
+      border: 1px solid var(--rule);
+    }
+    .cta-secondary:hover { border-color: var(--fg); }
+    .cta-secondary:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+
+    .doors {
+      max-width: 760px;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .door {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--rule);
+      text-decoration: none;
+      color: var(--fg);
+    }
+    .door:hover .door-title { color: var(--red); }
+    .door:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+
+    .door-left {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .door-title {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .door-desc {
+      font-size: 14px;
+      color: var(--mid);
+      line-height: 1.45;
+    }
+
+    .door-meta {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: var(--mid);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .suite-section {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--rule);
+    }
+
+    .suite-head {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .suite-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .suite-card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 2px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      text-decoration: none;
+      color: var(--fg);
+      transition: border-color 120ms ease;
+    }
+    .suite-card:hover { border-color: var(--red); }
+    .suite-card:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+
+    .suite-card-top {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .suite-card-title {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      line-height: 1.3;
+      color: var(--fg);
+    }
+
+    .suite-card-url {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      color: var(--red);
+    }
+
+    .suite-card-desc {
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--mid);
+    }
+
+    .suite-card-price {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: var(--fg);
+      line-height: 1.4;
+      padding-top: 8px;
+    }
+
+    footer {
+      border-top: 1px solid var(--rule);
+      padding: 20px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--mid);
+    }
+
+    footer a {
+      color: var(--fg);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    footer a:hover { color: var(--red); }
+
+    @media (max-width: 900px) {
+      .suite-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 560px) {
+      main { padding: 32px 16px 48px; gap: 32px; }
+      header, footer { padding-left: 16px; padding-right: 16px; }
+      .door { flex-direction: column; gap: 6px; }
+      .cta-primary, .cta-secondary { width: 100%; }
+      .suite-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header>
+    <a class="wordmark" href="/">aah, <span>monster!</span></a>
+    <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle light or dark theme">Dark</button>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="tag-row">
+        <span class="tag-hot">From LinkedIn</span>
+        <span class="meta-note">one document, no calls</span>
+      </div>
+
+      <h1>you skipped the workshop.</h1>
+
+      <p class="lead">
+        Most positioning work dies inside six weeks of workshops, sticky notes, and Slack threads that nobody reads twice. I write one blunt diagnostic document instead.
+      </p>
+      <p class="lead-muted">
+        Pick a door. No discovery call, no calendar link, no gate.
+      </p>
+
+      <div class="cta-row">
+        <a class="cta-primary" href="/brand-audit/">Personal Brand Audit · €199</a>
+        <a class="cta-secondary" href="/">Open full site</a>
+      </div>
+    </section>
+
+    <nav class="doors" aria-label="Recommended pages">
+      <a class="door" href="/brand-audit/">
+        <span class="door-left">
+          <span class="door-title">Personal Brand Audit</span>
+          <span class="door-desc">Written diagnosis. Where your positioning fails.</span>
+        </span>
+        <span class="door-meta">€199 · 48h</span>
+      </a>
+
+      <a class="door" href="/manifesto/">
+        <span class="door-left">
+          <span class="door-title">The Manifesto</span>
+          <span class="door-desc">Why posting more never fixes weak positioning.</span>
+        </span>
+        <span class="door-meta">Free read</span>
+      </a>
+
+      <a class="door" href="/the-monster-job/">
+        <span class="door-left">
+          <span class="door-title">The Monster Job</span>
+          <span class="door-desc">Full written brand architecture for founders and executives who hate endless meetings.</span>
+        </span>
+        <span class="door-meta">€2,500</span>
+      </a>
+
+      <a class="door" href="/ai-executive/">
+        <span class="door-left">
+          <span class="door-title">AI Executive System</span>
+          <span class="door-desc">Stop being the bottleneck. Written operating system, ready to run.</span>
+        </span>
+        <span class="door-meta">€1,500</span>
+      </a>
+
+      <a class="door" href="/tools/positioning-linter/">
+        <span class="door-left">
+          <span class="door-title">B2B Positioning Linter</span>
+          <span class="door-desc">Test a headline for safe corporate phrasing right now.</span>
+        </span>
+        <span class="door-meta">Free tool</span>
+      </a>
+    </nav>
+
+    <section class="suite-section" aria-labelledby="suite-heading">
+      <div class="suite-head">
+        <span class="meta-note">nine small tools on *.aah.monster</span>
+        <h2 id="suite-heading">the b2b diagnostic suite.</h2>
+        <p class="lead-muted">
+          Free pre-checks run in your browser. Paid audits and subscriptions apply the fix. Same async ethos, zero calls.
+        </p>
+      </div>
+
+      <div class="suite-grid">
+        <a class="suite-card" href="https://funnel.aah.monster/" target="_blank" rel="noopener">
+          <div class="suite-card-top">
+            <span class="suite-card-title">Funnel by aah</span>
+            <span class="suite-card-url">funnel.aah.monster →</span>
+            <p class="suite-card-desc">Checks paid landing pages on iPhone and desktop for broken forms, consent banner overlap and dropped GA4/CRM leads.</p>
+          </div>
+          <span class="suite-card-price">Free check · Audit EUR 149 · Solo EUR 49/mo</span>
+        </a>
+
+        <a class="suite-card" href="https://answer.aah.monster/" target="_blank" rel="noopener">
+          <div class="suite-card-top">
+            <span class="suite-card-title">Answer by aah</span>
+            <span class="suite-card-url">answer.aah.monster →</span>
+            <p class="suite-card-desc">Diagnoses why ChatGPT, Perplexity and Claude cite your competitors instead of you, with evidence and page briefs.</p>
+          </div>
+          <span class="suite-card-price">Free check · Audit EUR 149</span>
+        </a>
+
+        <a class="suite-card" href="https://facts.aah.monster/" target="_blank" rel="noopener">
+          <div class="suite-card-top">
+            <span class="suite-card-title">Facts by aah</span>
+            <span class="suite-card-url">facts.aah.monster →</span>
+            <p class="suite-card-desc">Finds where your public pages contradict each other on prices, plan limits and company numbers, in English and German.</p>
+          </div>
+          <span class="suite-card-price">Free scan · Core EUR 39/mo</span>
+        </a>
+
+        <a class="suite-card" href="https://nda.aah.monster/" target="_blank" rel="noopener">
+          <div class="suite-card-top">
+            <span class="suite-card-title">NDA by aah</span>
+            <span class="suite-card-url">nda.aah.monster →</span>
+            <p class="suite-card-desc">Scans agency sites for confidential client-name leaks in alt text, file names, metadata and documents. Client names never leave your browser.</p>
+          </div>
+          <span class="suite-card-price">Free scan · Audit EUR 149 · Pro EUR 49/mo</span>
+        </a>
+
+        <a class="suite-card" href="https://utm.aah.monster/" target="_blank" rel="noopener">
+          <div class="suite-card-top">
+            <span class="suite-card-title">UTM by aah</span>
+            <span class="suite-card-url">utm.aah.monster →</span>
+            <p class="suite-card-desc">Reads your GA4 source export and finds every attribution leak, with the tested regex fix. No Google connection, no login.</p>
+          </div>
+          <span class="suite-card-price">Free check · Fix Pass EUR 19</span>
+        </a>
+
+        <a class="suite-card" href="https://calls.aah.monster/" target="_blank" rel="noopener">
+          <div class="suite-card-top">
+            <span class="suite-card-title">Calls by aah</span>
+            <span class="suite-card-url">calls.aah.monster →</span>
+            <p class="suite-card-desc">Turns sales call transcripts into ranked buyer questions and page briefs. Names redacted locally, nothing uploaded.</p>
+          </div>
+          <span class="suite-card-price">Free (5 calls) · Solo EUR 39/mo</span>
+        </a>
+
+        <a class="suite-card" href="https://patch.aah.monster/" target="_blank" rel="noopener">
+          <div class="suite-card-top">
+            <span class="suite-card-title">Patch by aah</span>
+            <span class="suite-card-url">patch.aah.monster →</span>
+            <p class="suite-card-desc">Turns SEO findings into diffs you approve once, applies them and proves each change in the raw HTML. Nothing written without your approval.</p>
+          </div>
+          <span class="suite-card-price">Free (3 diffs/mo) · Solo EUR 29/mo</span>
+        </a>
+
+        <a class="suite-card" href="https://mica.aah.monster/" target="_blank" rel="noopener">
+          <div class="suite-card-top">
+            <span class="suite-card-title">MiCA by aah</span>
+            <span class="suite-card-url">mica.aah.monster →</span>
+            <p class="suite-card-desc">Pre-checks crypto marketing drafts against 8 MiCA rules in your browser, before legal review. A pre-check, not legal advice.</p>
+          </div>
+          <span class="suite-card-price">Free pre-check · Waitlist</span>
+        </a>
+
+        <a class="suite-card" href="https://claims.aah.monster/" target="_blank" rel="noopener">
+          <div class="suite-card-top">
+            <span class="suite-card-title">Claims by aah</span>
+            <span class="suite-card-url">claims.aah.monster →</span>
+            <p class="suite-card-desc">Scans EU compliance and product pages for stale or unclear claims against a sourced regulatory timeline. A pre-check, not legal advice.</p>
+          </div>
+          <span class="suite-card-price">Free scan · Audit EUR 149</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Built by <a rel="author" href="/about/">Adrian M. Peticila</a> · async only</span>
+    <a href="/">aah.monster</a>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('themeToggle');
+      var root = document.documentElement;
+      function apply(theme) {
+        if (theme === 'dark') {
+          root.setAttribute('data-theme', 'dark');
+          btn.textContent = 'Light';
+        } else {
+          root.removeAttribute('data-theme');
+          btn.textContent = 'Dark';
+        }
+      }
+      var saved = null;
+      try { saved = localStorage.getItem('aah-theme'); } catch (e) {}
+      if (saved === 'dark') apply('dark');
+      btn.addEventListener('click', function () {
+        var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        try { localStorage.setItem('aah-theme', next); } catch (e) {}
+        apply(next);
+      });
+    })();
+  </script>
+</body>
+</html>
