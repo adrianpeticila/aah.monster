@@ -116,7 +116,7 @@ The system arrives in 48 to 72 hours with the files and checklist. You decide wh
 
 A private operating system for the executive whose judgment is carrying too much of the business.
 
-[ask for the system →](mailto:hello@aah.monster?subject=AI%20Executive%20System)
+[pay €1,500 & get the system →](https://buy.stripe.com/14A5kD4Zb2tM1vW63vaIM0j)
 
 48 to 72 hours · written delivery · no calls. If you want a larger brand intervention after this, see [The Monster Job](https://aah.monster/the-monster-job/).
 
