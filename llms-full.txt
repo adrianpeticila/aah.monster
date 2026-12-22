@@ -1679,10 +1679,3 @@ no. Shippable fixes that raise citation probability: entity, proof, structure.
 ### 10. how do we start and stop?
 start with the audit (48h). Monthly after that, no long lock-in.
 
----
-
-## From LinkedIn hub (/li/)
-
-- URL: https://aah.monster/li/ (Markdown twin: https://aah.monster/li.md)
-- Purpose: Direct landing page for LinkedIn readers. One document, no calls. Lists the 5 core doors (Personal Brand Audit, The Manifesto, The Monster Job, AI Executive System, B2B Positioning Linter) plus the full 9-tool B2B diagnostic suite on `*.aah.monster` (Funnel, Answer, Facts, NDA, UTM, Calls, Patch, MiCA, Claims).
-

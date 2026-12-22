@@ -12,7 +12,7 @@ Built and maintained with an AI pair, supervised by [Gorgona v0.2.1](https://git
 
 Voice DNA & cadence gating engine: [grai.page](https://grai.page) ([OpenAI ChatGPT Plugin](https://grai.page/try)).
 
-Live: [aah.monster](https://aah.monster) · LinkedIn hub: [aah.monster/li/](https://aah.monster/li/) ([md](https://aah.monster/li.md))
+Live: [aah.monster](https://aah.monster)
 
 ## Tools
 

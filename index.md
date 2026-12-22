@@ -168,7 +168,6 @@ Adrian M. Peticila applies brand architecture thinking to individuals, the same 
 ## Links
 
 - Website: [aah.monster](https://aah.monster)
-- From LinkedIn hub: [aah.monster/li/](https://aah.monster/li/) ([md](https://aah.monster/li.md))
 - LinkedIn: [linkedin.com/in/adrian-peticila](https://www.linkedin.com/in/adrian-peticila/)
 - X/Twitter: [x.com/adrianmpeticila](https://x.com/adrianmpeticila)
 - Crunchbase: [crunchbase.com/person/adrian-peticila](https://www.crunchbase.com/person/adrian-peticila)
