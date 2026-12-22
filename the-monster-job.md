@@ -65,11 +65,13 @@ the full thing. positioning, voice, linkedin rewritten from scratch, 30 posts re
 - 3-month content strategy
 - final brand OS PDF
 
-[apply for The Monster Job →](https://buy.stripe.com/00w7sL8bn9We5Mc2RjaIM02)
+[lock your slot via Stripe, €2,500 →](https://buy.stripe.com/00w7sL8bn9We5Mc2RjaIM02)
+
+[view anonymized sample PDF →](https://aah.monster/samples/aah-monster-brand-audit-sample.pdf)
 
 €2,500 · one-time · 4 weeks · async · no calls
 
-4-week sprint · fully async · no refunds
+Week-1 Positioning Checkpoint Guarantee: Pay €2,500 upfront to lock one of 4 monthly Q1 slots. You receive the complete Positioning Document and LinkedIn Rewrite in Week 1. If it does not clearly outperform your current positioning, reply 'refund' within 7 days for a 100% refund and keep the diagnostic.
 
 03 — process 03
 

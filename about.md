@@ -86,14 +86,6 @@ Marketing Leaders Are Focused On The Wrong AI Risks
 
 read the interview →
 
-[](https://citationlabs.com/adrian-peticila-ai-visibility/)
-
-Citation Labs
-
-Adrian Peticila on Why AI Visibility Belongs to Leadership
-
-read the interview →
-
 [](https://ideamensch.com/adrian-peticila/)
 
 IdeaMensch
