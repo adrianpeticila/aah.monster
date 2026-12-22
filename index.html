@@ -932,7 +932,7 @@
 
     /* ── FOOTER ── */
     footer { background: var(--bg); padding: 4rem 3rem; border-top: 1px solid var(--rule); }
-    .footer-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: flex-start; gap: 3rem; padding-bottom: 3rem; border-bottom: 1px solid var(--rule); flex-wrap: wrap; }
+    .footer-inner { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: minmax(200px, 1.35fr) repeat(5, minmax(0, 1fr)); align-items: start; gap: 2rem; padding-bottom: 3rem; border-bottom: 1px solid var(--rule); }
     .f-logo { font-family: var(--display); font-size: 1.5rem; color: var(--fg); margin-bottom: 0.7rem; }
     .f-brand p { font-size: 0.78rem; color: var(--mid-t); max-width: 220px; line-height: 1.55; margin-bottom: 1rem; }
     .f-brand a { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--red); text-decoration: none; }
@@ -941,7 +941,10 @@
     .f-col ul li { margin-bottom: 0.55rem; }
     .f-col ul a { font-size: 0.78rem; color: var(--mid-t); text-decoration: none; transition: color 0.2s; }
     .f-col ul a:hover { color: var(--fg); }
-    .f-bottom { max-width: 1100px; margin: 2rem auto 0; display: flex; justify-content: space-between; font-size: 0.67rem; color: var(--mid-t); opacity: 0.5; }
+    .f-bottom { max-width: 1180px; margin: 2rem auto 0; display: flex; justify-content: space-between; font-size: 0.67rem; color: var(--mid-t); opacity: 0.5; }
+    @media (max-width: 1024px) {
+      .footer-inner { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem 2rem; }
+    }
 
     /* ── RESPONSIVE ── */
     @media (max-width: 768px) {
@@ -961,7 +964,7 @@
       .step { border-right: none; padding: 2rem 0; border-bottom: 1px solid var(--rule); }
       .about-grid { grid-template-columns: 1fr; gap: 3rem; }
       .cta-sec { padding: 5rem 0; }
-      .footer-inner { flex-direction: column; }
+      .footer-inner { grid-template-columns: 1fr; gap: 2rem; }
       .f-bottom { flex-direction: column; gap: 0.3rem; }
     }
   </style>
