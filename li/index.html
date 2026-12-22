@@ -59,6 +59,7 @@
       --bg: #F2F1ED;
       --fg: #111111;
       --mid: #595959;
+      --mid-t: #595959;
       --mid-soft: #777777;
       --card: #FFFFFF;
       --card-border: rgba(17, 17, 17, 0.09);
@@ -73,6 +74,7 @@
       --bg: #0F0F0F;
       --fg: #F0EFEB;
       --mid: #999999;
+      --mid-t: #999999;
       --mid-soft: #999999;
       --card: #1A1A1A;
       --card-border: rgba(255, 255, 255, 0.08);
@@ -137,41 +139,79 @@
     }
     .skip-link:focus { top: 8px; }
 
-    header {
-      border-bottom: 1px solid var(--rule);
-      padding: 16px 24px;
+    /* ── NAV ── */
+    nav.site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
       display: flex;
-      align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.1rem 3rem;
+      background: var(--bg);
+      border-bottom: 1px solid var(--rule);
+      transition: background 140ms ease;
+      flex-wrap: wrap;
     }
-
-    .wordmark {
+    .nav-logo {
       font-family: var(--display);
-      font-size: 24px;
-      line-height: 1.05;
-      letter-spacing: -0.01em;
+      font-size: 1.25rem;
+      line-height: 1;
       color: var(--fg);
       text-decoration: none;
       white-space: nowrap;
     }
-    .wordmark span { color: var(--red); }
-
-    .theme-btn {
-      font-family: var(--body);
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: 0.8px;
-      text-transform: uppercase;
-      background: transparent;
-      color: var(--fg);
-      border: 1px solid var(--rule);
-      border-radius: 2px;
-      padding: 6px 12px;
-      cursor: pointer;
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
     }
-    .theme-btn:hover { border-color: var(--fg); }
-    .theme-btn:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+    .nav-link {
+      font-family: var(--body);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--mid);
+      text-decoration: none;
+      transition: color 120ms ease;
+      white-space: nowrap;
+    }
+    .nav-link:hover { color: var(--fg); }
+    .nav-link.suite:hover { color: var(--red); }
+    .nav-cta {
+      font-family: var(--body);
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: var(--red);
+      color: #FFFFFF;
+      text-decoration: none;
+      padding: 0.65rem 1.4rem;
+      border-radius: 2px;
+      transition: background 120ms ease;
+      white-space: nowrap;
+    }
+    .nav-cta:hover { background: var(--red-deep); }
+    #theme-toggle {
+      background: none;
+      border: 1px solid var(--rule);
+      color: var(--fg);
+      font-family: var(--body);
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.5rem 0.9rem;
+      border-radius: 2px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    #theme-toggle:hover { border-color: var(--fg); }
+    #theme-toggle:focus-visible, .nav-cta:focus-visible, .nav-link:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
 
     main {
       flex: 1;
@@ -414,32 +454,34 @@
       padding-top: 8px;
     }
 
-    footer {
-      border-top: 1px solid var(--rule);
-      padding: 20px 24px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      font-size: 12px;
-      color: var(--mid);
-    }
-
-    footer a {
-      color: var(--fg);
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
-    footer a:hover { color: var(--red); }
+    /* ── FOOTER ── */
+    footer { background: var(--bg); padding: 4rem 3rem; border-top: 1px solid var(--rule); }
+    .footer-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: flex-start; gap: 3rem; padding-bottom: 3rem; border-bottom: 1px solid var(--rule); flex-wrap: wrap; }
+    .f-logo { font-family: var(--display); font-size: 1.5rem; color: var(--fg); margin-bottom: 0.7rem; }
+    .f-brand p { font-size: 0.78rem; color: var(--mid-t); max-width: 220px; line-height: 1.55; margin-bottom: 1rem; }
+    .f-brand a { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--red); text-decoration: none; }
+    .f-col h3 { font-size: 0.6rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--mid-t); opacity: 0.75; margin-bottom: 1rem; }
+    .f-col ul { list-style: none; }
+    .f-col ul li { margin-bottom: 0.55rem; }
+    .f-col ul a { font-size: 0.78rem; color: var(--mid-t); text-decoration: none; transition: color 120ms ease; }
+    .f-col ul a:hover { color: var(--fg); }
+    .f-bottom { max-width: 1100px; margin: 2rem auto 0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; font-size: 0.67rem; color: var(--mid-t); opacity: 0.8; }
 
     @media (max-width: 900px) {
       .suite-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
 
+    @media (max-width: 768px) {
+      nav.site-nav { padding: 1rem 1.25rem; }
+      .nav-links { gap: 0.9rem; }
+      .nav-link { font-size: 0.62rem; }
+      footer { padding: 3rem 1.25rem; }
+      .footer-inner { flex-direction: column; gap: 2rem; }
+      .f-bottom { flex-direction: column; align-items: flex-start; gap: 0.4rem; }
+    }
+
     @media (max-width: 560px) {
       main { padding: 32px 16px 48px; gap: 32px; }
-      header, footer { padding-left: 16px; padding-right: 16px; }
       .door { flex-direction: column; gap: 6px; }
       .cta-primary, .cta-secondary { width: 100%; }
       .suite-grid { grid-template-columns: 1fr; }
@@ -449,10 +491,17 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header>
-    <a class="wordmark" href="/">aah, <span>monster!</span></a>
-    <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle light or dark theme">Dark</button>
-  </header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <a href="/" class="nav-logo">aah, monster!</a>
+    <div class="nav-links">
+      <a href="/about/" class="nav-link">about</a>
+      <a href="/manifesto/" class="nav-link">manifesto</a>
+      <a href="/free-checklist/" class="nav-link">free checklist</a>
+      <a href="#suite-heading" class="nav-link suite">b2b suite</a>
+      <button id="theme-toggle" type="button" aria-label="Toggle dark mode">◐ dark</button>
+      <a href="/brand-audit/" class="nav-cta">get audited →</a>
+    </div>
+  </nav>
 
   <main id="main">
     <section class="hero">
@@ -613,29 +662,107 @@
   </main>
 
   <footer>
-    <span>Built by <a rel="author" href="/about/">Adrian M. Peticila</a> · async only</span>
-    <a href="/">aah.monster</a>
+    <div class="footer-inner">
+      <div class="f-brand">
+        <div class="f-logo">aah, monster!</div>
+        <p>brand strategy for founders and C-suite who are tired of being invisible.</p>
+        <a href="https://www.linkedin.com/in/adrian-peticila/" target="_blank" rel="noopener">→ linkedin</a>
+      </div>
+      <div class="f-col">
+        <h3>offers</h3>
+        <ul>
+          <li><a href="/the-monster-job/">The Monster Job, €2,500</a></li>
+          <li><a href="/monster-retainer/">The Monster on Retainer, €2k/mo</a></li>
+          <li><a href="/brand-audit/">Personal Brand Audit, €199</a></li>
+          <li><a href="/ai-executive/">AI Executive System, €1,500</a></li>
+          <li><a href="/voice-fingerprint/">Voice Fingerprint, €249</a></li>
+          <li><a href="/positioning-sprint/">Positioning Sprint, €499</a></li>
+          <li><a href="/free-checklist/">Free Checklist</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h3>pages</h3>
+        <ul>
+          <li><a href="/about/">about</a></li>
+          <li><a href="/manifesto/">manifesto</a></li>
+          <li><a href="/vs-pr-agency/">vs. pr agencies</a></li>
+          <li><a href="/vs-ghostwriters/">vs. ghostwriters</a></li>
+          <li><a href="/stealth-to-launch/">stealth to launch</a></li>
+          <li><a href="/li/">from linkedin</a></li>
+          <li><a href="https://www.linkedin.com/in/adrian-peticila/" target="_blank" rel="noopener">linkedin</a></li>
+          <li><a href="https://www.crunchbase.com/person/adrian-peticila" target="_blank" rel="noopener">crunchbase</a></li>
+          <li><a href="https://x.com/adrianmpeticila" target="_blank" rel="noopener">x / twitter</a></li>
+          <li><a href="https://www.producthunt.com/@adrian_m_peticila" target="_blank" rel="noopener">product hunt</a></li>
+          <li><a href="/privacy/">privacy</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h3>books</h3>
+        <ul>
+          <li><a href="https://payhip.com/b/tgiAM" target="_blank" rel="noopener">Fear is the Brand Killer, €49</a></li>
+          <li><a href="https://payhip.com/b/mKgTI" target="_blank" rel="noopener">Personal Branding Manual, €97</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h3>tools</h3>
+        <ul>
+          <li><a href="/tools/positioning-linter/">Positioning Linter</a></li>
+          <li><a href="/tools/llms-generator/">LLMs.txt Generator</a></li>
+          <li><a href="/daemon/">Daemon Telemetry</a></li>
+          <li><a href="/mcp/">MCP Positioning Audit</a></li>
+          <li><a href="/gaia-code/">Gaia Code</a></li>
+          <li><a href="/eos-mcp/">Eos MCP</a></li>
+          <li><a href="https://grai.page/" target="_blank" rel="noopener">grai.page Voice Workbench</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h3>b2b suite</h3>
+        <ul>
+          <li><a href="https://funnel.aah.monster/" target="_blank" rel="noopener">Funnel by aah</a></li>
+          <li><a href="https://answer.aah.monster/" target="_blank" rel="noopener">Answer by aah</a></li>
+          <li><a href="https://facts.aah.monster/" target="_blank" rel="noopener">Facts by aah</a></li>
+          <li><a href="https://nda.aah.monster/" target="_blank" rel="noopener">NDA by aah</a></li>
+          <li><a href="https://utm.aah.monster/" target="_blank" rel="noopener">UTM by aah</a></li>
+          <li><a href="https://calls.aah.monster/" target="_blank" rel="noopener">Calls by aah</a></li>
+          <li><a href="https://patch.aah.monster/" target="_blank" rel="noopener">Patch by aah</a></li>
+          <li><a href="https://mica.aah.monster/" target="_blank" rel="noopener">MiCA by aah, free</a></li>
+          <li><a href="https://claims.aah.monster/" target="_blank" rel="noopener">Claims by aah</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>Published by <a rel="author" href="/about/" style="color:inherit;text-decoration:underline;">Adrian M. Peticila</a> · © 2026 aah, monster!</span>
+      <span>Contact: hello@aah.monster · <time datetime="2026-12-22">Updated December 2026</time></span>
+      <div class="colophon-gorgona" style="display:inline-flex;align-items:center;gap:6px;font-family:monospace;font-size:11px;opacity:0.75;">
+        <span>Engine:</span>
+        <a href="https://github.com/adrianpeticila/gorgona" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:4px;text-decoration:none;color:inherit;border:1px solid currentColor;padding:2px 6px;border-radius:3px;">
+          <svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          <span>Gorgona</span>
+          <svg width="11" height="11" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25z"/></svg>
+        </a>
+      </div>
+    </div>
   </footer>
 
   <script>
     (function () {
-      var btn = document.getElementById('themeToggle');
+      var btn = document.getElementById('theme-toggle');
       var root = document.documentElement;
       function apply(theme) {
         if (theme === 'dark') {
           root.setAttribute('data-theme', 'dark');
-          btn.textContent = 'Light';
+          btn.textContent = '◐ light';
         } else {
           root.removeAttribute('data-theme');
-          btn.textContent = 'Dark';
+          btn.textContent = '◐ dark';
         }
       }
       var saved = null;
-      try { saved = localStorage.getItem('aah-theme'); } catch (e) {}
+      try { saved = localStorage.getItem('theme'); } catch (e) {}
       if (saved === 'dark') apply('dark');
       btn.addEventListener('click', function () {
         var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-        try { localStorage.setItem('aah-theme', next); } catch (e) {}
+        try { localStorage.setItem('theme', next); } catch (e) {}
         apply(next);
       });
     })();
