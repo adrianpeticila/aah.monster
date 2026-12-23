@@ -152,6 +152,8 @@ the same person everywhere. if a profile isn't linked here, it isn't me.
 - [Threads](https://www.threads.com/@adrian.peticila)
 - [Facebook](https://www.facebook.com/adrian.peticila/)
 - [Buy Me a Coffee](https://buymeacoffee.com/adrianmpeticila)
+- [Favikon](https://creator.favikon.com/profile/648c53273d7bf34a332d24cf/)
+- [Krown](https://krown.me/adrian-m-peticila)
 
 tired of being\
 invisible?
