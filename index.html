@@ -926,25 +926,35 @@
     .cta-sub a { color: #AAAAAA; text-decoration: underline; }
 
     /* ── FOOTER ── */
-    footer { position: relative; width: 100%; background: #F7F3EC; padding: 4rem 3rem clamp(320px, 28vw, 520px); border-top: 1px solid var(--rule); overflow: hidden; isolation: isolate; }
+    footer { position: relative; width: 100%; background: #F7F3EC; padding: 4.5rem 3rem clamp(340px, 29vw, 520px); border-top: 1px solid var(--rule); overflow: hidden; isolation: isolate; }
     [data-theme="dark"] footer { background: #1F1E1D; }
+    footer::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background-image: repeating-linear-gradient(to bottom, rgba(17,17,17,0.065) 0 1px, transparent 1px 5px); mask-image: linear-gradient(to bottom, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.45) 55%, transparent 78%); -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.45) 55%, transparent 78%); }
+    [data-theme="dark"] footer::before { background-image: repeating-linear-gradient(to bottom, rgba(255,255,255,0.065) 0 1px, transparent 1px 5px); }
     .footer-bg-art { position: absolute; left: 0; right: 0; bottom: 0; height: clamp(360px, 42vw, 620px); z-index: 0; pointer-events: none; user-select: none; overflow: hidden; mask-image: linear-gradient(to bottom, transparent 0%, black 28%); -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 28%); }
     .footer-bg-art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center bottom; display: block; }
     .footer-bg-art .art-dark { display: none; }
     [data-theme="dark"] .footer-bg-art .art-light { display: none; }
     [data-theme="dark"] .footer-bg-art .art-dark { display: block; }
-    .footer-inner { position: relative; z-index: 2; max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: minmax(200px, 1.35fr) repeat(5, minmax(0, 1fr)); align-items: start; gap: 2rem; padding-bottom: 3rem; border-bottom: 1px solid var(--rule); }
-    .f-logo { font-family: var(--display); font-size: 1.5rem; color: var(--fg); margin-bottom: 0.7rem; }
-    .f-brand p { font-size: 0.78rem; color: var(--mid); max-width: 220px; line-height: 1.55; margin-bottom: 1rem; }
+    .footer-inner { position: relative; z-index: 2; max-width: 1180px; margin: 0 auto; display: flex; justify-content: space-between; align-items: start; gap: 3.5rem; padding-bottom: 3rem; border-bottom: 1px solid var(--rule); }
+    .f-brand { flex: 0 1 31%; max-width: 340px; }
+    .f-logo { font-family: var(--display); font-size: 1.65rem; color: var(--fg); margin-bottom: 0.75rem; line-height: 1.05; }
+    .f-brand p { font-size: 0.8rem; color: var(--mid); line-height: 1.6; margin-bottom: 1.15rem; }
+    .f-brand-links { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; align-items: center; }
     .f-brand a { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--red); text-decoration: none; }
-    .f-col h3 { font-size: 0.6rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--mid); opacity: 0.85; margin-bottom: 1rem; }
+    .f-brand .f-email { font-size: 0.72rem; color: var(--fg); opacity: 0.8; text-transform: none; letter-spacing: 0.01em; font-weight: 600; }
+    .f-cols { flex: 0 1 62%; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.75rem 2rem; }
+    .f-col h3 { font-size: 0.6rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--mid); opacity: 0.85; margin-bottom: 0.85rem; }
+    .f-col h3.f-subhead { margin-top: 1.5rem; }
     .f-col ul { list-style: none; }
-    .f-col ul li { margin-bottom: 0.55rem; }
-    .f-col ul a { font-size: 0.78rem; color: var(--fg); opacity: 0.82; text-decoration: none; transition: opacity 0.2s; }
+    .f-col ul li { margin-bottom: 0.48rem; }
+    .f-col ul a { font-size: 0.76rem; color: var(--fg); opacity: 0.82; text-decoration: none; transition: opacity 0.2s; line-height: 1.45; }
     .f-col ul a:hover { opacity: 1; }
-    .f-bottom { position: relative; z-index: 2; max-width: 1180px; margin: 2rem auto 0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; font-size: 0.67rem; color: var(--mid); opacity: 0.9; }
+    .f-bottom { position: relative; z-index: 2; max-width: 1180px; margin: 1.5rem auto 0; display: flex; justify-content: space-between; align-items: center; gap: 2rem; font-size: 0.67rem; color: var(--mid); opacity: 0.92; }
+    .f-bottom-right { display: inline-flex; align-items: center; gap: 1rem; flex-wrap: wrap; justify-content: flex-end; }
     @media (max-width: 1024px) {
-      .footer-inner { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem 2rem; }
+      .footer-inner { flex-direction: column; gap: 2.5rem; }
+      .f-brand { max-width: none; }
+      .f-cols { width: 100%; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
     }
 
     /* ── RESPONSIVE ── */
@@ -970,9 +980,11 @@
       .step { border-right: none; padding: 2rem 0; border-bottom: 1px solid var(--rule); }
       .about-grid { grid-template-columns: 1fr; gap: 3rem; }
       .cta-sec { padding: 5rem 0; }
-      .footer-inner { grid-template-columns: 1fr; gap: 2rem; }
-      .f-bottom { flex-direction: column; align-items: flex-start; gap: 0.4rem; }
-      footer { padding: 3rem 1.5rem 250px; }
+      .footer-inner { gap: 2rem; }
+      .f-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 1.25rem; }
+      .f-bottom { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+      .f-bottom-right { justify-content: flex-start; }
+      footer { padding: 3rem 1.5rem 240px; }
       .footer-bg-art { height: 320px; }
     }
   </style>
@@ -1592,82 +1604,87 @@
       <img class="art-dark" src="/img/footer-leviathan-dark.webp" alt="" width="1344" height="756" loading="lazy" decoding="async">
     </div>
     <div class="footer-inner">
-
       <div class="f-brand">
         <div class="f-logo">aah, monster!</div>
         <p>brand strategy for founders and C-suite who are tired of being invisible.</p>
-        <a href="https://www.linkedin.com/in/adrian-peticila/" target="_blank">→ linkedin</a>
+        <div class="f-brand-links">
+          <a href="https://www.linkedin.com/in/adrian-peticila/" target="_blank" rel="noopener">→ linkedin</a>
+          <span class="f-email">hello@aah.monster</span>
+        </div>
       </div>
-      <div class="f-col">
-        <h3>offers</h3>
-        <ul>
-          <li><a href="/the-monster-job/">The Monster Job, €2,500</a></li>
-          <li><a href="/monster-retainer/">The Monster on Retainer, €2k/mo</a></li>
-          <li><a href="/brand-audit/">Personal Brand Audit, €199</a></li>
-          <li><a href="/ai-executive/">AI Executive System, €1,500</a></li><li><a href="/voice-fingerprint/">Voice Fingerprint, €249</a></li>
-          <li><a href="/positioning-sprint/">Positioning Sprint, €499</a></li>
-          <li><a href="/free-checklist/">Free Checklist</a></li>
-        </ul>
-      </div>
-      <div class="f-col">
-        <h3>pages</h3>
-        <ul>
-          <li><a href="/about/">about</a></li>
-          <li><a href="/manifesto/">manifesto</a></li>
-          <li><a href="/vs-pr-agency/">vs. pr agencies</a></li>
-          <li><a href="/vs-ghostwriters/">vs. ghostwriters</a></li>
-          <li><a href="/stealth-to-launch/">stealth to launch</a></li>
-          <li><a href="https://www.linkedin.com/in/adrian-peticila/" target="_blank">linkedin</a></li>
-          <li><a href="https://www.crunchbase.com/person/adrian-peticila" target="_blank">crunchbase</a></li>
-          <li><a href="https://x.com/adrianmpeticila" target="_blank">x / twitter</a></li>
-          <li><a href="https://www.producthunt.com/@adrian_m_peticila" target="_blank">product hunt</a></li>
-          <li><a href="/privacy/">privacy</a></li>
-        </ul>
-      </div>
-      <div class="f-col">
-        <h3>books</h3>
-        <ul>
-          <li><a href="https://payhip.com/b/tgiAM" target="_blank">Fear is the Brand Killer, €49</a></li>
-          <li><a href="https://payhip.com/b/mKgTI" target="_blank">Personal Branding Manual, €97</a></li>
-        </ul>
-      </div>
-      <div class="f-col">
-        <h3>tools</h3>
-        <ul>
-          <li><a href="/tools/positioning-linter/">Positioning Linter</a></li>
-          <li><a href="/tools/llms-generator/">LLMs.txt Generator</a></li>
-          <li><a href="/daemon/">Daemon Telemetry</a></li>
-          <li><a href="/mcp/">MCP Positioning Audit</a></li>
-          <li><a href="/gaia-code/">Gaia Code</a></li>
-          <li><a href="/eos-mcp/">Eos MCP</a></li>
-          <li><a href="https://grai.page/" target="_blank" rel="noopener">grai.page Voice Workbench</a></li>
-        </ul>
-      </div>
-      <div class="f-col">
-        <h3>b2b suite</h3>
-        <ul>
-          <li><a href="https://funnel.aah.monster/" target="_blank" rel="noopener">Funnel by aah</a></li>
-          <li><a href="https://answer.aah.monster/" target="_blank" rel="noopener">Answer by aah</a></li>
-          <li><a href="https://facts.aah.monster/" target="_blank" rel="noopener">Facts by aah</a></li>
-          <li><a href="https://nda.aah.monster/" target="_blank" rel="noopener">NDA by aah</a></li>
-          <li><a href="https://utm.aah.monster/" target="_blank" rel="noopener">UTM by aah</a></li>
-          <li><a href="https://calls.aah.monster/" target="_blank" rel="noopener">Calls by aah</a></li>
-          <li><a href="https://patch.aah.monster/" target="_blank" rel="noopener">Patch by aah</a></li>
-          <li><a href="https://mica.aah.monster/" target="_blank" rel="noopener">MiCA by aah, free</a></li>
-          <li><a href="https://claims.aah.monster/" target="_blank" rel="noopener">Claims by aah</a></li>
-        </ul>
+      <div class="f-cols">
+        <div class="f-col">
+          <h3>offers</h3>
+          <ul>
+            <li><a href="/the-monster-job/">The Monster Job, €2,500</a></li>
+            <li><a href="/monster-retainer/">The Monster on Retainer, €2k/mo</a></li>
+            <li><a href="/brand-audit/">Personal Brand Audit, €199</a></li>
+            <li><a href="/ai-executive/">AI Executive System, €1,500</a></li>
+            <li><a href="/voice-fingerprint/">Voice Fingerprint, €249</a></li>
+            <li><a href="/positioning-sprint/">Positioning Sprint, €499</a></li>
+            <li><a href="/free-checklist/">Free Checklist</a></li>
+          </ul>
+        </div>
+        <div class="f-col">
+          <h3>pages</h3>
+          <ul>
+            <li><a href="/about/">about</a></li>
+            <li><a href="/manifesto/">manifesto</a></li>
+            <li><a href="/vs-pr-agency/">vs. pr agencies</a></li>
+            <li><a href="/vs-ghostwriters/">vs. ghostwriters</a></li>
+            <li><a href="/stealth-to-launch/">stealth to launch</a></li>
+            <li><a href="https://www.linkedin.com/in/adrian-peticila/" target="_blank" rel="noopener">linkedin</a></li>
+            <li><a href="https://www.crunchbase.com/person/adrian-peticila" target="_blank" rel="noopener">crunchbase</a></li>
+            <li><a href="https://x.com/adrianmpeticila" target="_blank" rel="noopener">x / twitter</a></li>
+            <li><a href="https://www.producthunt.com/@adrian_m_peticila" target="_blank" rel="noopener">product hunt</a></li>
+            <li><a href="/privacy/">privacy</a></li>
+          </ul>
+          <h3 class="f-subhead">books</h3>
+          <ul>
+            <li><a href="https://payhip.com/b/tgiAM" target="_blank" rel="noopener">Fear is the Brand Killer, €49</a></li>
+            <li><a href="https://payhip.com/b/mKgTI" target="_blank" rel="noopener">Personal Branding Manual, €97</a></li>
+          </ul>
+        </div>
+        <div class="f-col">
+          <h3>tools</h3>
+          <ul>
+            <li><a href="/tools/positioning-linter/">Positioning Linter</a></li>
+            <li><a href="/tools/llms-generator/">LLMs.txt Generator</a></li>
+            <li><a href="/daemon/">Daemon Telemetry</a></li>
+            <li><a href="/mcp/">MCP Positioning Audit</a></li>
+            <li><a href="/gaia-code/">Gaia Code</a></li>
+            <li><a href="/eos-mcp/">Eos MCP</a></li>
+            <li><a href="https://grai.page/" target="_blank" rel="noopener">grai.page Voice Workbench</a></li>
+          </ul>
+        </div>
+        <div class="f-col">
+          <h3>b2b suite</h3>
+          <ul>
+            <li><a href="https://funnel.aah.monster/" target="_blank" rel="noopener">Funnel by aah</a></li>
+            <li><a href="https://answer.aah.monster/" target="_blank" rel="noopener">Answer by aah</a></li>
+            <li><a href="https://facts.aah.monster/" target="_blank" rel="noopener">Facts by aah</a></li>
+            <li><a href="https://nda.aah.monster/" target="_blank" rel="noopener">NDA by aah</a></li>
+            <li><a href="https://utm.aah.monster/" target="_blank" rel="noopener">UTM by aah</a></li>
+            <li><a href="https://calls.aah.monster/" target="_blank" rel="noopener">Calls by aah</a></li>
+            <li><a href="https://patch.aah.monster/" target="_blank" rel="noopener">Patch by aah</a></li>
+            <li><a href="https://mica.aah.monster/" target="_blank" rel="noopener">MiCA by aah, free</a></li>
+            <li><a href="https://claims.aah.monster/" target="_blank" rel="noopener">Claims by aah</a></li>
+          </ul>
+        </div>
       </div>
     </div>
     <div class="f-bottom">
       <span>Published by <a rel="author" href="/about/" style="color:inherit;text-decoration:underline;">Adrian M. Peticila</a> · © 2026 aah, monster!</span>
-      <span>Contact: hello@aah.monster · <time datetime="2026-11-20">Updated November 2026</time></span>
-      <div class="colophon-gorgona" style="display:inline-flex;align-items:center;gap:6px;font-family:monospace;font-size:11px;opacity:0.75;margin-top:8px;">
-        <span>Engine:</span>
-        <a href="https://github.com/adrianpeticila/gorgona" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:4px;text-decoration:none;color:inherit;border:1px solid currentColor;padding:2px 6px;border-radius:3px;">
-          <svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
-          <span>Gorgona</span>
-          <span>★</span>
-        </a>
+      <div class="f-bottom-right">
+        <span><time datetime="2026-11-20">Updated November 2026</time></span>
+        <div class="colophon-gorgona" style="display:inline-flex;align-items:center;gap:6px;font-family:monospace;font-size:11px;opacity:0.85;">
+          <span>Engine:</span>
+          <a href="https://github.com/adrianpeticila/gorgona" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:4px;text-decoration:none;color:inherit;border:1px solid currentColor;padding:2px 6px;border-radius:3px;">
+            <svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+            <span>Gorgona</span>
+            <span>★</span>
+          </a>
+        </div>
       </div>
     </div>
   </footer>
