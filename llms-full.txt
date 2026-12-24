@@ -94,11 +94,11 @@ No. Every engagement starts with a written brief and ends with a written deliver
 
 ---
 
-## Digital Products (self-serve, Payhip)
+## Digital Products & Published Books
 
-- **grai — The Personal Voice Engine** ($69): https://grai.page/. 100% offline HTML5 workbench, Voice DNA profiler, and deterministic 6-rule cadence gate. Repository: https://github.com/adrianpeticila/grai
-- **Fear is the Brand Killer** (€49): https://payhip.com/b/tgiAM. PDF on the psychology of brand failure and what kills positioning before it starts
-- **The Ultimate Personal Branding Manual** (€97): https://payhip.com/b/mKgTI. 97-point personal branding system
+- **grai: The Personal Voice Engine** ($0 Free scorer, $490/yr Solo-Boutique, $790/yr Agency Annual, $3,500/quarter Q1 Founding Fleet): https://grai.page/. Local-first HTML5 workbench, Voice DNA profiler, and deterministic 9-rule cadence gate + CV >= 0.32 floor. Repository: https://github.com/adrianpeticila/grai
+- **Fear is the Brand Killer** (€49, ASIN `B0H8Q8CFWK`): Amazon https://www.amazon.com/dp/B0H8Q8CFWK · Google Play https://play.google.com/store/books/details?id=QxLzEQAAQBAJ. Book on the psychology of brand failure and what kills positioning before it starts.
+- **The Ultimate Personal Branding Manual** (€97, ASIN `B0H8KGRPXG`): Amazon https://www.amazon.com/dp/B0H8KGRPXG · Google Play https://play.google.com/store/books/details?id=KxLzEQAAQBAJ. 97-point personal branding system.
 
 ---
 
