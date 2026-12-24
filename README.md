@@ -58,3 +58,10 @@ Autonomous agents can query products and initiate programmatic checkout:
 ## Copyright
 
 Copyright (c) 2026 Adrian M. Peticila. All rights reserved.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="img/footer-leviathan-dark.webp">
+    <img src="img/footer-leviathan-light.webp" alt="aah.monster editorial engraving" width="100%">
+  </picture>
+</p>
