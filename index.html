@@ -926,7 +926,7 @@
     .cta-sub a { color: #AAAAAA; text-decoration: underline; }
 
     /* ── FOOTER ── */
-    footer { background: var(--bg); padding: 4rem 3rem 0; border-top: 1px solid var(--rule); overflow-x: clip; }
+    footer { background: var(--bg); padding: 4rem 3rem; border-top: 1px solid var(--rule); }
     .footer-inner { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: minmax(200px, 1.35fr) repeat(5, minmax(0, 1fr)); align-items: start; gap: 2rem; padding-bottom: 3rem; border-bottom: 1px solid var(--rule); }
     .f-logo { font-family: var(--display); font-size: 1.5rem; color: var(--fg); margin-bottom: 0.7rem; }
     .f-brand p { font-size: 0.78rem; color: var(--mid-t); max-width: 220px; line-height: 1.55; margin-bottom: 1rem; }
@@ -937,11 +937,6 @@
     .f-col ul a { font-size: 0.78rem; color: var(--mid-t); text-decoration: none; transition: color 0.2s; }
     .f-col ul a:hover { color: var(--fg); }
     .f-bottom { max-width: 1180px; margin: 2rem auto 0; display: flex; justify-content: space-between; font-size: 0.67rem; color: var(--mid-t); opacity: 0.5; }
-    .footer-art { position: relative; width: calc(100% + 6rem); margin: 2.5rem -3rem 0; line-height: 0; overflow: hidden; pointer-events: none; user-select: none; mask-image: linear-gradient(to bottom, transparent 0%, black 22%); -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 22%); }
-    .footer-art img { display: block; width: 100%; height: auto; max-height: 360px; object-fit: cover; object-position: center bottom; }
-    .footer-art .art-dark { display: none; }
-    [data-theme="dark"] .footer-art .art-light { display: none; }
-    [data-theme="dark"] .footer-art .art-dark { display: block; }
     @media (max-width: 1024px) {
       .footer-inner { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem 2rem; }
     }
@@ -966,9 +961,6 @@
       .cta-sec { padding: 5rem 0; }
       .footer-inner { grid-template-columns: 1fr; gap: 2rem; }
       .f-bottom { flex-direction: column; gap: 0.3rem; }
-      footer { padding: 3rem 1.5rem 0; }
-      .footer-art { width: calc(100% + 3rem); margin: 2rem -1.5rem 0; }
-      .footer-art img { height: 220px; max-height: 220px; }
     }
   </style>
   <link rel="model-context-protocol" type="application/json" href="/.well-known/mcp.json">
@@ -1660,10 +1652,6 @@
           <span>★</span>
         </a>
       </div>
-    </div>
-    <div class="footer-art" aria-hidden="true">
-      <img class="art-light" src="/img/footer-leviathan-light.webp" alt="" width="1344" height="756" loading="lazy" decoding="async">
-      <img class="art-dark" src="/img/footer-leviathan-dark.webp" alt="" width="1344" height="756" loading="lazy" decoding="async">
     </div>
   </footer>
 
