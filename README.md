@@ -32,7 +32,7 @@ A brand should make you feel something. Most make you feel nothing at all, which
 
 | Operating Invariant | Live Surface | Third-Party Proof |
 | :--- | :--- | :--- |
-| **100% Async Written Delivery**<br />48h to 4 weeks depending on scope, upfront EUR pricing, zero calls. | **6 Apex Tools + 9 B2B Diagnostics**<br />Client-side pre-checks on `aah.monster` and `*.aah.monster` subdomains. | **5 Independent Features**<br />[Authority Magazine](https://medium.com/authority-magazine/adrian-m-peticila-of-aah-monster-on-how-to-build-your-brand-as-an-executive-and-why-it-matters-1f9ebf5c0485), [IdeaMensch](https://ideamensch.com/adrian-peticila/), [The CMO](https://thecmo.com/career/adrian-peticila-2/), [Fractional Insider](https://fractionalinsider.com/from-full-time-exec-to-fractional-leader-how-adrian-peticila-delivers-fast-measurable-results/), [BizStack](https://bizstack.tech/adrian-m-peticila/). |
+| **100% Async Written Delivery**<br />48h to 4 weeks depending on scope, upfront EUR pricing, zero calls. | **6 Apex Tools + 9 B2B Diagnostics**<br />Client-side pre-checks on `aah.monster` and `*.aah.monster` subdomains. | **6 Independent Features**<br />[Authority Magazine (Executive Brand)](https://medium.com/authority-magazine/adrian-m-peticila-of-aah-monster-on-how-to-build-your-brand-as-an-executive-and-why-it-matters-1f9ebf5c0485), [Authority Magazine (Guardians of AI)](https://authoritymag.co/articles/adrian-m-peticila-why-deleting-ai-buzzwords-fails-if-you-keep-writing-formulaic), [IdeaMensch](https://ideamensch.com/adrian-peticila/), [The CMO](https://thecmo.com/career/adrian-peticila-2/), [Fractional Insider](https://fractionalinsider.com/from-full-time-exec-to-fractional-leader-how-adrian-peticila-delivers-fast-measurable-results/), [BizStack](https://bizstack.tech/adrian-m-peticila/). |
 
 ---
 
@@ -112,7 +112,8 @@ Autonomous agents can query offers and initiate programmatic checkout:
 - [***The Ultimate Personal Branding Manual***](https://www.amazon.com/dp/B0H8KGRPXG) (€97 · ASIN `B0H8KGRPXG` · [Amazon](https://www.amazon.com/dp/B0H8KGRPXG) · [Google Play](https://play.google.com/store/books/details?id=KxLzEQAAQBAJ))
 
 ### Press & Third-Party Proof
-- [Authority Magazine](https://medium.com/authority-magazine/adrian-m-peticila-of-aah-monster-on-how-to-build-your-brand-as-an-executive-and-why-it-matters-1f9ebf5c0485): Adrian M. Peticila of Aah, Monster! on How to Build Your Brand as an Executive.
+- [Authority Magazine (Executive Brand)](https://medium.com/authority-magazine/adrian-m-peticila-of-aah-monster-on-how-to-build-your-brand-as-an-executive-and-why-it-matters-1f9ebf5c0485): Adrian M. Peticila of Aah, Monster! on How to Build Your Brand as an Executive.
+- [Authority Magazine (Guardians of AI)](https://authoritymag.co/articles/adrian-m-peticila-why-deleting-ai-buzzwords-fails-if-you-keep-writing-formulaic): Adrian M. Peticila on Why Deleting AI Buzzwords Fails If You Keep Writing Formulaic Marketing Content.
 - [The CMO](https://thecmo.com/career/adrian-peticila-2/): CMO Building an AI-Native Marketing Organization Says Marketing Leaders Are Focused on the Wrong AI Risks.
 - [Fractional Insider](https://fractionalinsider.com/from-full-time-exec-to-fractional-leader-how-adrian-peticila-delivers-fast-measurable-results/): How Adrian Peticila Delivers Fast, Measurable Results.
 - [BizStack](https://bizstack.tech/adrian-m-peticila/): Executive Profile & Positioning Architecture.
